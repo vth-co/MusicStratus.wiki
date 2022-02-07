@@ -1,3 +1,34 @@
-![DB Schema](https://i.gyazo.com/307284f26317e2d3dc20218981df7c5f.png)
+## Users
+| Column Name      | Datatype |  Details |
+| ----------- | ----------- | ----------- |
+| id      | int       | pk |
+| username      | varchar       | |
+| email   | varchar        |
+| imageUrl   |  varchar       |
+| hashedPassword   |   varchar      |
+| createdAt    |  timestamp      |  |
+| updatedAt      | timestamp       |  |
 
-![Code](https://i.gyazo.com/f33d376a1452f2719b7d6aca8508224c.png)
+## Comments
+| Column Name      | Datatype |  Details |
+| ----------- | ----------- | ----------- |
+| id      | int       | pk |
+| userId   | int        |
+| songId   |  int       |
+| body   |   text   |
+| createdAt    |  timestamp      |  |
+| updatedAt      | timestamp       |  |
+
+## Songs
+| Column Name      | Datatype |  Details |
+| ----------- | ----------- | ----------- |
+| id      | int       | pk |
+| userId   | varchar        |
+| url   |  varchar       |
+| title   |   varchar      |
+| createdAt    |  timestamp      |  |
+| updatedAt      | timestamp       |  |
+
+![DB Schema](https://i.gyazo.com/c3dadbda84a263998c10634073bd486f.png)
+
+![Code](https://i.gyazo.com/52e6d59aedb5158518fc0913bc7fe53e.png)
